@@ -1,4 +1,3 @@
-# Welding Process Simulation of Cylinder-Plate Joint 
 ![multiphysics simulation results](https://user-images.githubusercontent.com/130690758/231846303-70d77884-349b-44fe-b7a1-a63c180c3b59.png)
 
 In many manufacturing processes, smaller components are joined together by a variety of joining techniques to form the main structure. Welding is one such commonly used joining technique. An undesirable side-effect of welding is the generation of residual stresses and deformations in the component and the quality of the weld has a substantial impact on the fatigue life of the structure. These resultant deformations may render the component unsuitable for further use. Also, the residual stresses form the input for subsequent manufacturing or structural processes. 
