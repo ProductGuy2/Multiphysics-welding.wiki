@@ -1,6 +1,5 @@
 # Welding Process Simulation of Cylinder-Plate Joint 
-!
-[multiphysics simulation results](https://user-images.githubusercontent.com/130690758/231846303-70d77884-349b-44fe-b7a1-a63c180c3b59.png)
+![multiphysics simulation results](https://user-images.githubusercontent.com/130690758/231846303-70d77884-349b-44fe-b7a1-a63c180c3b59.png)
 
 A solid cylinder with a number of holes machined through it is joined to a thin cover plate. The joining is achieved through two short fillet welds placed at the junction of the cylinder and two flanges of the cover plate. The objective of the welding simulation is to study the temperatures generated during the welding process and investigate the residual stresses in the component after welding
 
