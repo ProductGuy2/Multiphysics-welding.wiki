@@ -9,3 +9,4 @@ A solid cylinder with a number of holes machined through it is joined to a thin 
 Only half the model is considered herein. Though the four welds (2 on each half) are placed sequentially and the whole model should be considered for a full description of the welding effects, in order to understand the local stresses and deformations effects introduced by each weld, only the half-model is considered here. 
 The solid cylinder of radius 100 mm is modeled using hexahedral elements. The cover plate of radius 125 mm and flanges are modeled using shell elements. Weld filler 1 is modeled using shell elements and weld filler 2 is modeled using solid elements. 
 
+See weld.proc in the [repo](https://github.com/ProductGuy2/MultiphysicsExamples/blob/c8be6365bfecf107e00ea58f8bad7524fc23f5d3/weld.proc)
