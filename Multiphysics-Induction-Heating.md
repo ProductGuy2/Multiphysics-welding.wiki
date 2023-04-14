@@ -7,3 +7,5 @@ If the model falls under (Anti)symmetric plane condition or Cyclic symmetric cri
 In this chapter, the heat treatment of a complete gear wheel model has been simplified using two methods mentioned below. Induction heating is used to heat up the gear wheel which is then followed by a quenching process. The quenching of the gear wheel leads to a thermally induced transformation of Austenite to Martensite. This is an important metallurgical process which leads to better material properties in areas where the phase transformation occurs, but it also introduces various residual stresses inside the gear wheel, and thus alter their mechanical properties. 
 Antisymmetry and symmetry conditions are applied to model only half of one tooth section of the gear wheel. 
 Cyclic symmetry and symmetry conditions are applied to model only half of one tooth section of the gear wheel.
+
+see **gear_cyclic.proc** in the [repo](https://github.com/ProductGuy2/Multiphysics-Examples/blob/2c5a44012c259fbf01c226cbdb03487c176cbc85/gear_cyclic.proc)
