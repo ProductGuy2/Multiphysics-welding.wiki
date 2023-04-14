@@ -5,3 +5,10 @@ Several examples are shared here for you to try Hexagon's multiphysics capabilit
 
 2. Multiphysics simulation of a welding process -> [here](https://github.com/ProductGuy2/Multiphysics-Examples/wiki/Multiphysics-simulation-of-a-welding-process) 
 
+3. Multiphysics Induction Heating -> [here](https://github.com/ProductGuy2/Multiphysics-Examples/wiki/Multiphysics-Induction-Heating) 
+
+4. Multiphysics Tube Welding using Induction Heating -> [here](https://github.com/ProductGuy2/Multiphysics-Examples/wiki/Multiphysics-Tube-Welding-using-Induction-Heating) 
+
+
+
+
