@@ -7,5 +7,3 @@ Two parallel plates form a capacitor, that contains a charge (see Figure 1). One
 Since the two plates are circular, an axisymmetric analysis will be performed. Air, both between the two plates and outside the plates, is taken into account to get a good representation of the electrostatic field. The air is only active in the electrostatic pass. The position of the nodes of the air region "contacting" the plates is updated based on the displacements of the plates. In order to avoid getting badly shaped elements due to the motion of the free plate, a region of air surrounding the plates is periodically remeshed. 
 
 See **capacitor.proc** in the [repo](https://github.com/ProductGuy2/Multiphysics-Examples/blob/12ec1cac2b66676d91d68895a95ec06a970b90df/capacitor.proc)
-
-See **cap_mesh.mfd** in the [repo](https://github.com/ProductGuy2/Multiphysics-Examples/blob/12ec1cac2b66676d91d68895a95ec06a970b90df/cap_mesh.mfd)
