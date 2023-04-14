@@ -1,3 +1,6 @@
+
+![Multiphysics Induction Heating](https://user-images.githubusercontent.com/130690758/232032960-8cb8414a-62dc-4023-8207-7d3b2bca0959.png)
+
 This example demonstrate the use of Antisymmetric plane, Symmetric plane, Cyclic Symmetric and Phase transformation capabilities to analyze the Induction heat treatment of a gear wheel. 
 
 If the model falls under (Anti)symmetric plane condition or Cyclic symmetric criteria, models size can be reduced to a great extent which leads to easy model setup, better control over model during pre and post analysis, significant reduction in the solution time and memory requirement. The possible model size reduction allows the user to study the model in more detail, since finer meshes can be used. 
