@@ -9,3 +9,5 @@ Antisymmetry and symmetry conditions are applied to model only half of one tooth
 Cyclic symmetry and symmetry conditions are applied to model only half of one tooth section of the gear wheel.
 
 see **gear_cyclic.proc** in the [repo](https://github.com/ProductGuy2/Multiphysics-Examples/blob/2c5a44012c259fbf01c226cbdb03487c176cbc85/gear_cyclic.proc)
+
+\#induction
